@@ -42,4 +42,6 @@ jobs:
         
         - name: Check out formatting
           run: npm run format:check
-      
+          
+        - name: Check out linting
+          run: npm run lint
