@@ -7,7 +7,7 @@ describe("getAPIKey", () => {
             "authorization": 'ApiKey my-api-key',
         };
         const apiKey = getAPIKey(headers);
-        expect(apiKey).toBe("api-key"); 
+        expect(apiKey).toBe("my-api-key"); 
     });
     test("returns null if the authorization header is less than 2 parts", () => {
         const headers = {
